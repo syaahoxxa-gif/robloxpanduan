@@ -1,6 +1,6 @@
 <?php
 session_start();
-$db = new PDO('mysql:host=sql209.infinityfree.com;port=3306;dbname=if0_43729001_robloxdb;charset=utf8mb4', 'if0_43729001', 'PASSWORD_LU', [
+$db = new PDO('mysql:host=sql209.infinityfree.com;port=3306;dbname=if0_43729001_robloxdb;charset=utf8mb4', 'if0_43729001', 'Syaahaha55', [
     PDO::ATTR_ERRMODE => PDO::ERRMODE_EXCEPTION,
     PDO::ATTR_DEFAULT_FETCH_MODE => PDO::FETCH_ASSOC,
 ]);
